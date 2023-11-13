@@ -1,6 +1,4 @@
-## How To
-
-### Pull Request
+# Pull Request
 
 1. Save and stash eventual changes that are not committed
 2. `git switch main`
